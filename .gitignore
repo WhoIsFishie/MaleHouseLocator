@@ -1,0 +1,7 @@
+# Local-only sample/test data (not needed to run the site)
+sample_request_details.csv
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
