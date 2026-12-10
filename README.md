@@ -32,8 +32,8 @@ Example request CSV:
 
 ```csv
 No.,Date & Time,Name,Mobile Number,District,Address,Road
-1209,08 Dec 23:55,mohamed maahin,9191966,Maafannu,town villa,aasari hingun
-850,08 Dec 18:47,Fathimath Anooza,7776517,Maafannu,"Fairy villa dhekunubai ,",Ali rasgefaanu magu
+1209,08 Dec 23:55,mohamed,NUMBER,Maafannu,HOUSENAME,aasari hingun
+850,08 Dec 18:47,Fathimath,NUMBER,Maafannu,"housename",Ali rasgefaanu magu
 ```
 
 After import:
